@@ -574,7 +574,7 @@
 			<artifactId>commons-collections4</artifactId>
 			<scope>compile</scope>
 			<optional>true</optional>
-			<version>4.4</version>
+			<version>4.6.0</version>
 		</dependency>
 	</dependencies>
 </project>
